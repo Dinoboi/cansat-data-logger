@@ -194,5 +194,5 @@ void loop() {
   Serial.println(" m");
 
   Serial.println();
-  delay(1000);
+  delay(250);
 }
