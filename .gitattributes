@@ -1,0 +1,3 @@
+*.m linguist-language=MATLAB
+*.py linguist-language=Python
+*.ino linguist-language=C++
